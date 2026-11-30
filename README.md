@@ -148,6 +148,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 
 ## Community SDKs
 
+- [jev-php](https://github.com/f-lombardo/jev-php) - PHP client for the System One API, extracted from LLPhant, returning Noul, Choice and Score answers as value objects with token usage.
 - [Spring AI TypeSafe](https://github.com/spring-ai-community/spring-ai-typesafe) - Java client for the System One API on Spring `RestClient`, plus Spring AI integrations that use it as a judge, a guardrail, a RAG post-processor and a tool index.
 - [typesafe_sdk](https://github.com/nshkrdotcom/typesafe_sdk) *(unmaintained)* - Elixir SDK for the System One API.
 - [typesafe-sdk-java](https://github.com/kgonia/typesafe-sdk-java) - Zero-dependency Java client (Java 21+).
@@ -172,6 +173,8 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 
 ## Libraries & Integrations
 
+- [D-means](https://github.com/gogoymh/d-means) - Clustering library in which K-means or another backbone draws the groups and a decision model, such as Jev through OpenRouter, decides where the texts between them belong.
+- [Laya for Home Assistant](https://github.com/allenporter/home-assistant-laya) - Home Assistant conversation agent that runs the open Laya decision model locally to pick intents and entities; sibling of a Jev version that uses the hosted API.
 - [pijev](https://github.com/TypeLLM/pijev) *(unmaintained)* - Drop-in wrapper for the official Python SDK that asks each question in several option orders and averages the answers, so a decision does not move when the options are shuffled.
 - [system-one](https://github.com/iamaamir/system-one) - Provider-neutral TypeScript runtime for typed decisions: the same call runs against Jev, a local implementation, or any `/v1/systemone` endpoint. No licence file.
 - [Jev-Mem](https://github.com/libingzheren/Jev-Mem) *(unmaintained)* - Memory layer for long-running agents that routes the frequent memory-management decisions to Jev and leaves the deeper reasoning to the LLM. Comes with a paper.
@@ -279,6 +282,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 
 ## Coding Agents & Developer Tools
 
+- [CodeOtter](https://github.com/dharmeshgurnani/codeotter) - Self-hosted pull request reviewer whose scored rubrics and yes-or-no merge gates come from a System One model, Jev or an open one on the same `/v1/systemone` contract.
 - [jev-rules](https://github.com/EliaAlberti/jev-rules) *(unmaintained)* - Scores your standing Claude Code instructions against each prompt and delivers only the ones Jev picks, once per session rather than per message. Ships a pane that shows which rules were chosen.
 - [Nerve](https://github.com/keeltrace/hermes-nerve) - Supervisory layer for Hermes agents that adds typed decisions, ranking and verification asynchronously, with Jev authoritative and an open model shadowing it.
 - [pi-jev](https://github.com/y0usaf/pi-jev) - Jev as a decision layer for the Pi coding agent in three places: a gate that judges `bash`, `write` and `edit` calls before they run, an output judge that reads what a `bash` call printed, and a tool the model can call directly.
@@ -286,6 +290,8 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) *(unmaintained)* - Claude Code plugin that replaces the compaction summary with Jev decisions. Every tool call and result is scored; stale ones are dropped or truncated, and everything kept stays verbatim.
 - [Jev Codex Router](https://github.com/0xNatoshi/jev-codex-router) *(archived)* - Picks the model, reasoning depth, and speed mode for every Codex turn based on how hard Jev judges it to be. The author reports about 60% lower cost when replaying 237 real turns.
 - [Foreman](https://github.com/thruwire/foreman) - Puts Jev as a fast supervisor above slower coding agents such as Codex, starting from a ticket, spec, or bug report.
+- [Reflex](https://github.com/monotykamary/reflex) - Mac menu-bar app for the coding agents you run in herdr, where Jev routes what you ask to the right agent and gates permission requests.
+- [stingray](https://github.com/Nanako0129/stingray) - Stop hook for Claude Code, Codex and Grok Build that asks Jev whether a turn ended half-done, such as an announced action never carried out, and sends the agent back to finish.
 - [Winnow](https://github.com/GhalebDweikat/winnow) - Context sieve for Claude Code. Jev judges each tool result (Read, Bash, Grep output) for relevance before it enters the context window.
 - [Jev Review](https://github.com/devagrawal09/jev-review) *(unmaintained)* - Staged code-review workflow for JavaScript and TypeScript with a local dashboard. Jev screens correctness, security, reliability, compatibility, and test risk, then scores severity and suggests a reviewer, with no generative model involved.
 - [Jev Review MCP](https://github.com/NiazMorshed2007/jev-review) *(unmaintained)* - Local-first MCP server for continuous software-quality review by coding agents.
@@ -525,6 +531,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 
 ## Search & Knowledge Graphs
 
+- [Factoid](https://github.com/Endgame-Labs/factoid) - Turns documents into short cited facts, each tied to its place in the source, with Jev as the default decision model for classifying, linking and settling contradictions.
 - [Jev Search](https://github.com/superagents-lab/jev-search) - Search the web in plain language: Jev answers typed questions about your request, and the app uses those judgments to pick the query, the sources and the time range before ranking what comes back. Installable from the browser as an app.
 - [Blink](https://github.com/ellipsis-dev/blink) *(unmaintained)* - Semantic codebase search. At each directory level Jev ranks which files and folders are most likely relevant and sends more walkers there.
 - [neo4jev](https://github.com/jexp/neo4jev) *(unmaintained)* - Navigates a Neo4j graph by having Jev score neighbouring relationships, then beam-searching for the most probable path.
@@ -546,10 +553,13 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 
 ## Apps & Browser Extensions
 
+- [Ask Jev](https://github.com/kuhung/ask-jev) - Retro web app that answers everyday dilemmas with one Jev Noul, Choice or Score, with a built-in fallback when no key is set.
+- [Fleo](https://github.com/openairlabs/fleo-by-flyweel) - SEO and answer-engine content writer and TUI that uses Jev, through OpenRouter, for its typed audit decisions.
 - [Jev × WebMCP](https://github.com/sdras/jev-webmcp-extension) *(unmaintained)* - Chrome extension that discovers the WebMCP tools a page exposes and has Jev choose which one a sentence means, then fills in its arguments.
 - [JevIntent](https://github.com/Nisaka520/JevIntent) - WeChat plugin that reads intent, tone and reply posture from a long-pressed message and shows the verdict locally. Sends nothing and changes no chat history. Chinese.
 - [jev-哑巴微信](https://github.com/wuxie888/jev-yaba-wechat) *(unmaintained)* - Helper beside the WeChat window on macOS: an LLM drafts several possible replies and Jev scores them, leaving you to press send. Chinese.
 - [Jev demos](https://github.com/mayank953/Jev) *(unmaintained)* - Seven side-by-side demos that run with no keys and label themselves simulated. Each visitor's key gets its own budget by fingerprint, and any key is redacted out of upstream errors.
+- [Marmalade](https://github.com/AlexjComeau/marmalade) - Asks AI engines the questions your buyers ask and has Jev grade every answer: which brands it really means, which it recommends and whether it gets your facts right.
 - [Passage (Working Memory Jev)](https://github.com/AustinAWay/Working-Memory-Jev) *(unmaintained)* - Localhost tool for educators that flags where instructional text may ask a reader to hold too many ideas at once. Its evaluation opens by naming the two tests its own model fails. Custom licence, not open source.
 - [RikkaHub Plus](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) - Android chat client with a built-in Jev client: it scores stored memories for relevance in batches before retrieval, and exposes Jev to the model as a callable judgment tool. Endpoint and key are set in its settings. Chinese documentation.
 - [unclutter](https://github.com/kitze/unclutter) - Browser extension that removes page clutter using Jev and reusable template rules.
@@ -659,6 +669,8 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 
 ## Open Models & Reproductions
 
+- [ippon](https://github.com/sqwishai/ippon) - Runs open decision models on a Mac's GPU for text, images, audio and video, serving `/v1/systemone` so the official SDK can point at it.
+- [MedJev](https://github.com/JunMa11/MedJev) - Small model for extracting clinical variables from free-text notes on one local GPU, with a comparison against hosted Jev.
 - [WaterSheep](https://github.com/SamratDuttaOfficial/WaterSheep) - An open-weight model that answers Choice, Score and Noul questions, plus multi-label ones, with a probability for every option. Serves a local `POST /v1/systemone` endpoint; its README says TypeSafe's Python SDK works against it by changing the base URL. Also runs in the browser through ONNX.
 - [AgentJev](https://github.com/malevrigns/agent-jev) - A 0.6B decision model on a Qwen3 backbone with weights on Hugging Face: state in, a distribution over your options out, nothing decoded.
 - [OpenJev-Vision](https://github.com/IamBusy/OpenJev-Vision) *(unmaintained)* - Encodes an image once and answers several typed questions from the shared distribution. Ships synthetic scenes, trained readouts, a dataset and reproducible evaluations.
@@ -800,6 +812,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [MetaDecision-31B-Rain](https://github.com/chenyuwang166-oss/MetaDecision-31B-Rain) - Self-hosted service for a decision model built from Gemma 4 31B and a LoRA adapter, serving a Jev-compatible `POST /v1/systemone` for the JevBench harness. Needs an NVIDIA GPU with 80 GB of memory.
 - [laya-apple](https://github.com/tc3oliver/laya-apple) - Runs the open Laya decision model on a Mac's GPU and Neural Engine together, using the Neural Engine only where it matches upstream's answers, behind a Jev-style `/v1/systemone` server. Chinese and English.
 - [MicroLLM](https://github.com/jmrenouard/MicroLLM) - Local decision engine for Noul, Choice, Score and multi-label questions that runs a cascade of small encoders on CPU, with abstention, behind a Jev-compatible `POST /v1/systemone`, plus a Python client, MCP server and Gradio demo.
+- [WePocketModel](https://github.com/Tencent/WePocketModel) - Tencent's 2B and 4B on-device multimodal models whose one backbone covers embeddings, generation and typed decisions, answering System One requests.
 
 ## Games & Real-Time Demos
 
@@ -876,6 +889,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 
 Other community lists of Jev projects, each with its own scope and bar:
 
+- [Awesome Jev Security](https://github.com/Sarim-MBZUAI/awesome-jev-security) - Papers on the security, robustness and safety of Jev and other calibrated decision models.
 - [kydlikebtc/awesome-jev](https://github.com/kydlikebtc/awesome-jev) - Examples indexed by the decision each one makes, with runnable code beside them.
 - [Amal-David/awesome-jev](https://github.com/Amal-David/awesome-jev) - Demos, projects, SDKs and skills, with a curated gallery alongside.
 - [awesome-jev-by-typesafe](https://github.com/Anil-matcha/awesome-jev-by-typesafe) - Broad list with decision tables and a use-case map.

@@ -416,3 +416,19 @@ chenyuwang166-oss/fleet-handbook
 upstrategylab/cookie-away
 # Jev optional: an opt-in decision gate in an Obsidian vault template for AI agents; without it the gate is a written critique
 Saud-Zaid/Stratum
+# Jev optional: an opt-in decision loop beside the default direct control in a Codex computer-use bridge
+wangdada8208/codex-cua-jev
+# Jev optional: a guard the agent calls only when a key is configured, in a macOS computer-use kit
+Sur-Cai/macos-computer-use-kit
+# Jev optional: classifier for three opt-in experimental features in a queue for coding agents
+usestring/gate-inbox
+# Jev optional: one choice of change classifier, off unless selected, in a blogging protocol client
+blygger/blygger-studio
+# Jev optional: an opt-in perception endpoint in a Rust rewrite of a desktop agent app
+itsflownium/mercury-hermes-rust-rewrite
+# No Jev call: a local shell-command risk model that lists Jev only in its benchmark tables
+TannerMidd/LANCET-model
+# No Jev call: implements the /v1/systemone format with its own procedural engine, whose claims we cannot check
+pCwOrM/werr
+# No Jev call: a research corpus on procedural weight derivation, from the same author as werr
+pCwOrM/fractal-neural-synthesis
