@@ -10,7 +10,7 @@
 Jev answers structured questions (**Choice**, **Score**, **Noul**) about program state in a single fast pass. The projects below use it for the questions that come up again and again in real software: *should we, which one, how much, what next?* Open-ended generation and deep reasoning still go to a conventional LLM.
 
 <!-- stats:start -->
-**701 entries · every one checked to actually call Jev · last reviewed 2026-12-01**
+**701 entries · every one checked to actually call Jev · last reviewed 2026-12-03**
 <!-- stats:end -->
 
 There are over a thousand Jev repositories on GitHub, and most of them only mention it. This list is selective, and the bar is written down:
@@ -56,22 +56,22 @@ Browse and filter this list, and read guides on getting started and pricing, at 
 
 ## Trending
 
-Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-01.
+Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-03.
 
 | Project                         |  Stars | This week |
 | ------------------------------- | -----: | --------: |
-| vercel-labs/agent-desktop       | 27,668 |    +1,218 |
-| NandhaKishorM/laya              | 36,104 |      +182 |
-| browser-use/jev-ultrafast       | 24,822 |       +99 |
-| Carol-lyh/Jeveration            |    246 |       +89 |
-| jaredpalmer/kev                 | 10,186 |       +86 |
-| native-bond-lab/Jev-Interaction |    210 |       +80 |
-| zfkarl/MedJev                   |    318 |       +64 |
-| nickvasilescu/os1-her           |    123 |       +58 |
-| mode-io/vllm-jev                |  1,012 |       +56 |
-| nokia-applied-research/AnyJev   |  1,695 |       +55 |
+| vercel-labs/agent-desktop       | 27,812 |    +1,015 |
+| NandhaKishorM/laya              | 36,143 |      +160 |
+| Carol-lyh/Jeveration            |    261 |       +86 |
+| browser-use/jev-ultrafast       | 24,836 |       +81 |
+| jaredpalmer/kev                 | 10,207 |       +76 |
+| machinepulse-ai/karpo-browser   |    205 |       +61 |
+| nickvasilescu/os1-her           |    141 |       +57 |
+| jev-chat/jev-chat-jarvis        |  8,576 |       +56 |
+| mode-io/vllm-jev                |  1,023 |       +55 |
+| native-bond-lab/Jev-Interaction |    213 |       +54 |
 
-**New to this list this week:** `shengjidaguai-china/goutoujunshi-chat`, `Tencent/WePocketModel`, `machinepulse-ai/karpo-browser`, `JunMa11/MedJev`, `AlexjComeau/marmalade` and 14 more.
+**New to this list this week:** `Tencent/WePocketModel`, `JunMa11/MedJev`, `AlexjComeau/marmalade`, `sqwishai/ippon`, `openairlabs/fleo-by-flyweel` and 9 more.
 
 Sortable, with hands-on reviews: [mrjev.com/projects](https://mrjev.com/projects/?sort=rising).
 
