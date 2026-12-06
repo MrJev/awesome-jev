@@ -10,7 +10,7 @@
 Jev answers structured questions (**Choice**, **Score**, **Noul**) about program state in a single fast pass. The projects below use it for the questions that come up again and again in real software: *should we, which one, how much, what next?* Open-ended generation and deep reasoning still go to a conventional LLM.
 
 <!-- stats:start -->
-**701 entries · every one checked to actually call Jev · last reviewed 2026-12-05**
+**713 entries · every one checked to actually call Jev · last reviewed 2026-12-06**
 <!-- stats:end -->
 
 There are over a thousand Jev repositories on GitHub, and most of them only mention it. This list is selective, and the bar is written down:
@@ -56,22 +56,22 @@ Browse and filter this list, and read guides on getting started and pricing, at 
 
 ## Trending
 
-Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-05.
+Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-06.
 
-| Project                       |  Stars | This week |
-| ----------------------------- | -----: | --------: |
-| vercel-labs/agent-desktop     | 28,159 |      +974 |
-| NandhaKishorM/laya            | 36,191 |      +167 |
-| jaredpalmer/kev               | 10,238 |       +90 |
-| Parcha-ai/agentrun            |  1,364 |       +86 |
-| browser-use/jev-ultrafast     | 24,865 |       +83 |
-| Carol-lyh/Jeveration          |    271 |       +75 |
-| mode-io/vllm-jev              |  1,047 |       +69 |
-| nickvasilescu/os1-her         |    159 |       +67 |
-| jev-chat/jev-chat-jarvis      |  8,595 |       +57 |
-| machinepulse-ai/karpo-browser |    240 |       +54 |
+| Project                   |  Stars | This week |
+| ------------------------- | -----: | --------: |
+| vercel-labs/agent-desktop | 28,263 |      +951 |
+| NandhaKishorM/laya        | 36,208 |      +161 |
+| jaredpalmer/kev           | 10,246 |       +90 |
+| Parcha-ai/agentrun        |  1,368 |       +89 |
+| jev-chat/jev-chat-jarvis  |  8,626 |       +83 |
+| browser-use/jev-ultrafast | 24,869 |       +72 |
+| mode-io/vllm-jev          |  1,055 |       +70 |
+| nickvasilescu/os1-her     |    164 |       +68 |
+| Carol-lyh/Jeveration      |    274 |       +63 |
+| CopilotKit/openfuse       |  6,661 |       +51 |
 
-**New to this list this week:** `Tencent/WePocketModel`, `JunMa11/MedJev`, `AlexjComeau/marmalade`, `sqwishai/ippon`, `Endgame-Labs/factoid` and 9 more.
+**New to this list this week:** `Tencent/WePocketModel`, `RayTrace-Inc/RayTrace`, `JunMa11/MedJev`, `AlexjComeau/marmalade`, `cmpnd-ai/dspy-side-questions` and 20 more.
 
 Sortable, with hands-on reviews: [mrjev.com/projects](https://mrjev.com/projects/?sort=rising).
 
