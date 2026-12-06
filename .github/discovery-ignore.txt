@@ -432,3 +432,15 @@ TannerMidd/LANCET-model
 pCwOrM/werr
 # No Jev call: a research corpus on procedural weight derivation, from the same author as werr
 pCwOrM/fractal-neural-synthesis
+# Jev optional: one oracle in the examples folder of a library for auditable agent reasoning
+anteriorai/symbolic-reasoning
+# Jev optional: a TypeSafe plugin that is off until enabled, in a plugin collection for pi-in-go
+Pi-in-Go/pigpen
+# Needs an account we will not open: Jev runs through Cargo's connector inside a Cargo workspace
+getcargohq/lurka
+# Jev optional: an adapter that is off by default in a local job-search assistant
+haowen-ai/career-journal
+# Jev optional: an --infer flag on a deterministic static checker
+benomahony/zanity
+# Jev optional: TypeSafe System One is one protocol among many in an AI gateway
+Yachiiiiyo/xLyra
