@@ -424,6 +424,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [jev-router (hyspacex)](https://github.com/hyspacex/jev-router) - Self-hosted router for coding agents and OpenAI-compatible clients that asks Jev about each new task, applies YAML rules to pick a model and reasoning effort, and keeps that choice for the whole session.
 - [pi-jev-router (win4r)](https://github.com/win4r/pi-jev-router) - Pi extension that asks Jev to classify a task at task boundaries and picks a model from those Pi has by capability, context size, price and recent failures; it starts in a mode that only suggests. Chinese and English.
 - [codex-sift](https://github.com/romanmeclazcke/codex-sift) - Model routing for the Codex CLI: Jev rates how hard each turn is, and a YAML policy turns that into a model.
+- [Herdr-Jev](https://github.com/flaviomartil/herdr-jev) - Plugin for the Herdr pane manager that asks Jev to triage each coding-agent turn into a tier and reasoning effort, then hands it to Claude Code, Codex, Antigravity, Kimi or OpenCode, with a local heuristic when there is no key. Workers it starts skip permission prompts unless you set `HERDR_JEV_BYPASS=0`.
 
 ## Command-Line Tools
 
@@ -895,6 +896,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [NetworkChuck Jev guide](https://github.com/theNetworkChuck/jev-guide) - Five-chapter companion to a NetworkChuck video: the Playground first, then a first API call, the official skill in a coding agent, and a model router where Jev picks a small, medium or large model per request.
 - [Awesome Jev Prompts](https://github.com/vicfei/awesome-jev-prompts) - Question patterns, anti-patterns and calibration notes for Jev and other System One engines, sorted by question type and job, with a linter. English and Chinese.
 - [upskilling-mwc-taller](https://github.com/midudev/upskilling-mwc-taller) - Workshop by midudev on MCP UI, WebMCP, Jev and in-browser AI, with a live-coded first Jev decision and a proxy the exercises call. Spanish.
+- [Jev-Like Models in Decision Systems](https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV) - Survey of Jev and other typed decision models from a CUHK-Shenzhen-led group, with results from its JevLimit benchmark and a topic-sorted collection of the 316 papers it cites. Paper and results only; no benchmark code.
 
 ## Related Lists
 

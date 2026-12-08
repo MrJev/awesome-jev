@@ -444,3 +444,11 @@ haowen-ai/career-journal
 benomahony/zanity
 # Jev optional: TypeSafe System One is one protocol among many in an AI gateway
 Yachiiiiyo/xLyra
+# Jev optional: a travel-reminder check in production mode, off until enabled in settings, in a runtime that needs Feishu, map and rail accounts
+ErrDivine/MarvisSys
+# Jev optional: an experimental, off-by-default SystemOne route through OpenRouter in a multi-editor coding agent
+RandyNorthrup/muse-spark-code
+# Jev optional: an opt-in second opinion (decision.enabled) in a prompt-injection plugin for OpenCode
+psygreg/prompt-blocker
+# Jev optional: off until a config switch is set; also a MapleStory v83 private server that needs the commercial game client
+Incluwin/BotStory
