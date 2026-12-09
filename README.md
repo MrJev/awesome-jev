@@ -10,7 +10,7 @@
 Jev answers structured questions (**Choice**, **Score**, **Noul**) about program state in a single fast pass. The projects below use it for the questions that come up again and again in real software: *should we, which one, how much, what next?* Open-ended generation and deep reasoning still go to a conventional LLM.
 
 <!-- stats:start -->
-**714 entries · every one checked to actually call Jev · last reviewed 2026-12-08**
+**714 entries · every one checked to actually call Jev · last reviewed 2026-12-09**
 <!-- stats:end -->
 
 There are over a thousand Jev repositories on GitHub, and most of them only mention it. This list is selective, and the bar is written down:
@@ -56,22 +56,22 @@ Browse and filter this list, and read guides on getting started and pricing, at 
 
 ## Trending
 
-Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-08.
+Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-09.
 
 | Project                       |  Stars | This week |
 | ----------------------------- | -----: | --------: |
-| vercel-labs/agent-desktop     | 28,491 |      +823 |
-| Tencent/WePocketModel         |  1,064 |      +573 |
-| jaredpalmer/kev               | 10,522 |      +336 |
-| NandhaKishorM/laya            | 36,243 |      +139 |
-| machinepulse-ai/karpo-browser |    307 |      +102 |
-| Parcha-ai/agentrun            |  1,380 |       +85 |
-| browser-use/jev-ultrafast     | 24,906 |       +84 |
-| jev-chat/jev-chat-jarvis      |  8,637 |       +77 |
-| dzhng/jevgrep                 |  3,338 |       +54 |
-| mode-io/vllm-jev              |  1,060 |       +48 |
+| vercel-labs/agent-desktop     | 28,638 |      +970 |
+| Tencent/WePocketModel         |  1,112 |      +621 |
+| jaredpalmer/kev               | 10,604 |      +418 |
+| NandhaKishorM/laya            | 36,270 |      +166 |
+| browser-use/jev-ultrafast     | 24,955 |      +133 |
+| machinepulse-ai/karpo-browser |    309 |      +104 |
+| Parcha-ai/agentrun            |  1,383 |       +88 |
+| jev-chat/jev-chat-jarvis      |  8,641 |       +81 |
+| dzhng/jevgrep                 |  3,353 |       +69 |
+| Carol-lyh/Jeveration          |    310 |       +64 |
 
-**New to this list this week:** `flaviomartil/herdr-jev`, `RayTrace-Inc/RayTrace`, `cmpnd-ai/dspy-side-questions`, `spk-c/ninfer-all-rtx4090`, `OmniAI-Lab-CUHKSZ/REAL_JEV` and 9 more.
+**New to this list this week:** `flaviomartil/herdr-jev`, `RayTrace-Inc/RayTrace`, `OmniAI-Lab-CUHKSZ/REAL_JEV`, `cmpnd-ai/dspy-side-questions`, `spk-c/ninfer-all-rtx4090` and 9 more.
 
 Sortable, with hands-on reviews: [mrjev.com/projects](https://mrjev.com/projects/?sort=rising).
 
