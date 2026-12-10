@@ -452,3 +452,9 @@ RandyNorthrup/muse-spark-code
 psygreg/prompt-blocker
 # Jev optional: off until a config switch is set; also a MapleStory v83 private server that needs the commercial game client
 Incluwin/BotStory
+# Jev optional: a default-off, shadow-mode scorer that an admin must consent to, in an agent control plane
+avenoxai/serai-oss
+# Jev optional: backs one optional image-locating tool, configured separately, in a mobile testing MCP server
+cipherTing/TEA
+# Jev optional: one of several emotion-tagging backends in one voice hook of a skills collection
+shino369/kyoten-skills
