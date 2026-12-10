@@ -364,6 +364,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [Jevstice](https://github.com/veschin/jevstice) - Extension for oh-my-pi that sends an agent's requirements, plans, search candidates and acceptance claims to Jev and keeps each typed verdict as a diagnostic record, not a permission to run or stop.
 - [freejarvis](https://github.com/riecodes/freejarvis) - Runs your Claude Code terminals by voice on Windows; with a TypeSafe key, Jev sorts what you say first and answers small talk without calling the model.
 - [RayTrace](https://github.com/RayTrace-Inc/RayTrace) - Local sandbox that records what an agent touches, from files to network calls, with Jev ranking the likely causes of each tool call: your request, an earlier result, its plan or the project's instructions.
+- [sem-jiff](https://github.com/plannotator/sem-jiff) - Semantic diffs for code review that find moved, renamed, reformatted, extracted and inlined code with tree-sitter. With your own key, Jev gives a second opinion on extracted or inlined helpers that the rules rejected.
 
 ## Guardrails & Safety
 
@@ -392,6 +393,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [jev-enforce](https://github.com/erkamyaman/jev-enforce) - Claude Code plugin whose Stop and PostToolUse hooks ask Jev one question per rule in your CLAUDE.md or AGENTS.md and send broken rules back to Claude to fix in the same turn.
 - [Jev Security Scan](https://github.com/win4r/jev-security-scan) - Reviews Agent Skills, MCP configs and MCP source before install with local static checks and, when enabled, Jev judgments on redacted snippets, reporting file, line, category and what was not scanned. Chinese and English.
 - [SLOPGAP](https://github.com/OptikToolsGit/SLOPGAP) - Agent skill that runs Jev checks on an agent's live thinking, chat and tool calls, reports drift to a monitor chat and nudges the agent back on track.
+- [WithHuman](https://github.com/BobWithHuman/withhuman-core) - Runtime guard for autonomous coding agents that asks Jev what caused each action and whether it goes against what you asked, before it runs. A local Jev-compatible server can stand in.
 
 ## Model Routing
 
@@ -508,6 +510,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [Jev Desktop (Windows)](https://github.com/jacks3tr/Jev-Desktop) - Lets an agent hand off a Windows desktop task through MCP or the command line: Jev observes windows, chooses controls and types supplied text, and the agent gets the result or a request for help. Alpha.
 - [CUA-JEV](https://github.com/ZJU-REAL/CUA-JEV) - Computer-use agent framework for Windows: a text model proposes typed actions, Jev picks the action and the route that runs it (GUI, DOM, UIA, COM, CLI, MCP or file API), and a guard and a separate verifier check each step.
 - [karpo-browser](https://github.com/machinepulse-ai/karpo-browser) - Browser for AI agents, as an MCP server and Claude Code plugin, in which your agent's model plans and reads while a decision model picks each click, keystroke and scroll from the page's own options. Jev through OpenRouter by default, or any System One endpoint you host.
+- [jev-mcp](https://github.com/legostin/jev-mcp) - MCP server that lets Claude Code, Codex and other agents drive a real Chrome browser. The agent plans, and Jev makes the small calls: which element, which suggestion, whether to dismiss a banner. Works through TypeSafe or OpenRouter.
 
 ## Data & Observability
 
@@ -825,6 +828,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [MicroLLM](https://github.com/jmrenouard/MicroLLM) - Local decision engine for Noul, Choice, Score and multi-label questions that runs a cascade of small encoders on CPU, with abstention, behind a Jev-compatible `POST /v1/systemone`, plus a Python client, MCP server and Gradio demo.
 - [WePocketModel](https://github.com/Tencent/WePocketModel) - Tencent's 2B and 4B on-device multimodal models whose one backbone covers embeddings, generation and typed decisions, answering System One requests.
 - [NInfer](https://github.com/spk-c/ninfer-all-rtx4090) - Native LLM inference engine for the RTX 4090 whose server also speaks `/v1/systemone`.
+- [JevAlt](https://github.com/mertkayacs/jevalt) - Three open 4B decision models for English, Turkish and German, with GGUF builds that run on a CPU and a local server that speaks Jev's `/v1/systemone` API.
 
 ## Games & Real-Time Demos
 
