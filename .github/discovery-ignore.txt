@@ -458,3 +458,23 @@ avenoxai/serai-oss
 cipherTing/TEA
 # Jev optional: one of several emotion-tagging backends in one voice hook of a skills collection
 shino369/kyoten-skills
+# Jev optional: one of several prompt scorers, off unless selected, in a local model router
+sherwinvishesh/Intelligent-Model-Router
+# Jev optional: a decision stage reached through OpenRouter in a Gemini-driven ontology extractor
+gogoymh/ontology-anything
+# Jev optional: TypeSafe columns fall back to OpenAI in an AI spreadsheet built on Context.dev
+context-dot-dev/enrichable
+# Not about Jev: a general catalog of AI coding tools
+caglarsu/ai-coders-library
+# Jev is one model among five in a research pipeline on Polish statutes that also needs OpenRouter and SubQ keys
+mateuszkardas/polish-law-lean
+# No Jev call: a macOS workspace for Claude Code sessions whose hosted chat is moderated server-side
+fiberevm/studio
+# Needs an account we will not open: the default backend reaches Jev through the user's OpenCode account
+darwintechlab/openjev
+# Not Jev-specific: a general inference-engineering list with a few Jev entries among hundreds
+0xmsu/awesome-inference-engineering
+# No Jev call: its safety review uses InternLM's own SystemOne-protocol model as one of three channels
+MCJF28/mcp-hand
+# Jev optional: one of several decision providers in a TypeScript utility library
+feuersteiner/judgy
