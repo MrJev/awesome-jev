@@ -10,7 +10,7 @@
 Jev answers structured questions (**Choice**, **Score**, **Noul**) about program state in a single fast pass. The projects below use it for the questions that come up again and again in real software: *should we, which one, how much, what next?* Open-ended generation and deep reasoning still go to a conventional LLM.
 
 <!-- stats:start -->
-**724 entries · every one checked to actually call Jev · last reviewed 2026-12-15**
+**724 entries · every one checked to actually call Jev · last reviewed 2026-12-16**
 <!-- stats:end -->
 
 There are over a thousand Jev repositories on GitHub, and most of them only mention it. This list is selective, and the bar is written down:
@@ -56,22 +56,22 @@ Browse and filter this list, and read guides on getting started and pricing, at 
 
 ## Trending
 
-Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-15.
+Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-16.
 
 | Project                    |  Stars | This week |
 | -------------------------- | -----: | --------: |
-| vercel-labs/agent-desktop  | 29,079 |      +588 |
-| jaredpalmer/kev            | 10,803 |      +281 |
-| OmniAI-Lab-CUHKSZ/REAL_JEV |    285 |      +238 |
-| Tencent/WePocketModel      |  1,300 |      +236 |
-| browser-use/jev-ultrafast  | 25,070 |      +164 |
-| NandhaKishorM/laya         | 36,374 |      +131 |
-| AlexjComeau/marmalade      |    198 |      +101 |
-| slavabars/decision-cascade |    124 |      +100 |
-| sqwishai/ippon             |    152 |       +78 |
-| jiwidi/jiwo                |    313 |       +58 |
+| vercel-labs/agent-desktop  | 29,125 |      +487 |
+| jaredpalmer/kev            | 10,825 |      +221 |
+| OmniAI-Lab-CUHKSZ/REAL_JEV |    306 |      +209 |
+| Tencent/WePocketModel      |  1,301 |      +189 |
+| NandhaKishorM/laya         | 36,393 |      +123 |
+| browser-use/jev-ultrafast  | 25,076 |      +121 |
+| AlexjComeau/marmalade      |    199 |      +102 |
+| slavabars/decision-cascade |    123 |       +99 |
+| sqwishai/ippon             |    152 |       +65 |
+| flaviomartil/herdr-jev     |    283 |       +58 |
 
-**New to this list this week:** `droidrun/mobilerun-agents`, `mertkayacs/jevalt`, `anwarhermuche/suporte-ampere`, `plannotator/sem-jiff`, `BobWithHuman/withhuman-core` and 7 more.
+**New to this list this week:** `droidrun/mobilerun-agents`, `Eliot5566/paper-radar`, `mertkayacs/jevalt`, `anwarhermuche/suporte-ampere`, `plannotator/sem-jiff` and 8 more.
 
 Sortable, with hands-on reviews: [mrjev.com/projects](https://mrjev.com/projects/?sort=rising).
 
