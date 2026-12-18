@@ -10,7 +10,7 @@
 Jev answers structured questions (**Choice**, **Score**, **Noul**) about program state in a single fast pass. The projects below use it for the questions that come up again and again in real software: *should we, which one, how much, what next?* Open-ended generation and deep reasoning still go to a conventional LLM.
 
 <!-- stats:start -->
-**724 entries · every one checked to actually call Jev · last reviewed 2026-12-17**
+**724 entries · every one checked to actually call Jev · last reviewed 2026-12-18**
 <!-- stats:end -->
 
 There are over a thousand Jev repositories on GitHub, and most of them only mention it. This list is selective, and the bar is written down:
@@ -56,22 +56,22 @@ Browse and filter this list, and read guides on getting started and pricing, at 
 
 ## Trending
 
-Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-17.
+Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-18.
 
 | Project                       |  Stars | This week |
 | ----------------------------- | -----: | --------: |
-| vercel-labs/agent-desktop     | 29,177 |      +441 |
-| jaredpalmer/kev               | 10,848 |      +185 |
-| OmniAI-Lab-CUHKSZ/REAL_JEV    |    314 |      +185 |
-| Tencent/WePocketModel         |  1,305 |      +143 |
-| NandhaKishorM/laya            | 36,399 |      +108 |
-| browser-use/jev-ultrafast     | 25,090 |      +103 |
-| AlexjComeau/marmalade         |    200 |      +102 |
+| vercel-labs/agent-desktop     | 29,239 |      +416 |
+| jaredpalmer/kev               | 10,874 |      +171 |
+| OmniAI-Lab-CUHKSZ/REAL_JEV    |    314 |      +152 |
+| NandhaKishorM/laya            | 36,416 |      +115 |
+| machinepulse-ai/karpo-browser |    413 |      +103 |
+| AlexjComeau/marmalade         |    199 |      +100 |
+| Tencent/WePocketModel         |  1,311 |       +99 |
 | slavabars/decision-cascade    |    123 |       +99 |
-| machinepulse-ai/karpo-browser |    377 |       +67 |
-| flaviomartil/herdr-jev        |    284 |       +59 |
+| browser-use/jev-ultrafast     | 25,102 |       +98 |
+| flaviomartil/herdr-jev        |    284 |       +56 |
 
-**New to this list this week:** `droidrun/mobilerun-agents`, `gosuda/dalGona`, `Eliot5566/paper-radar`, `anwarhermuche/suporte-ampere`, `romaluev/jev-ego` and 4 more.
+**New to this list this week:** `gosuda/dalGona`, `Eliot5566/paper-radar`, `anwarhermuche/suporte-ampere`, `romaluev/jev-ego`, `v1k22/xpu-serve` and 3 more.
 
 Sortable, with hands-on reviews: [mrjev.com/projects](https://mrjev.com/projects/?sort=rising).
 
