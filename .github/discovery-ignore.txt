@@ -478,3 +478,41 @@ darwintechlab/openjev
 MCJF28/mcp-hand
 # Jev optional: one of several decision providers in a TypeScript utility library
 feuersteiner/judgy
+# Jev optional: one of five decision backends chosen with --decider, not the default, in a voice and screen agent
+walidboulanouar/freefall
+# Jev optional: one selectable decision backend among several in a voice and screen agent
+web-casa/divemakeup
+# No Jev call: Jev is named only as a planned optional layer (renamed from angel291592/Intent-Router)
+angel291592/dsh-myintent
+# Jev optional: OPENDIVE_DECIDER defaults to a local decider in a voice and screen agent
+BOT-HARI-01/opendive
+# No Jev call: a label-scoring decision server for vLLM named after Jev, with its own API
+kikoncuo/jevfire
+# Not about Jev: an LLM contamination benchmark that mentions Jev only as excluded
+nagisanzenin/ReverseBench
+# Jev optional: a decider behind a settings checkbox in a voice and screen agent
+Rikinshah787/open-skydive
+# Not Jev-specific: a general agent-skills list with a few Jev entries
+uhub/awesome-agent-skills
+# Jev optional: judges typed answers only in an optional text mode of a flashcard app
+koaning/calmcards
+# Jev optional: a voice start gate that falls back to DeepSeek, in a desktop agent that needs a Volcengine key
+AaronStone1683/Glide
+# Not about Jev: a /v1/systemone route is one feature of a general local inference engine
+lunaroute/lunatic-local
+# Jev optional: one decision endpoint among several in a general agent harness
+caudra/caudra
+# Not Jev-specific: a general AI-agent directory
+Awesome-llms-labs/awesome-ai-agents
+# Jev optional: filters OCR clues in an optional branch of a subtitle pipeline
+Yoru0908/maijev
+# Jev optional: opt-in second opinion (decision.enabled); renamed from psygreg/prompt-blocker
+psygreg/promptshield
+# Needs an account we will not open: reaches Jev only through the One CLI and account
+janmm97/oneclip
+# No Jev call: Jev-style decisions from open-model logprobs
+Shankaraa/mickey
+# Jev is one provider among many in a general LLM gateway
+dvarahq/dvara-ai-gateway
+# Needs an account we will not open: the default backend reaches Jev through the user's OpenCode account
+atvari-eu/opencode-decisions

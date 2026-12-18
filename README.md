@@ -396,6 +396,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [SLOPGAP](https://github.com/OptikToolsGit/SLOPGAP) - Agent skill that runs Jev checks on an agent's live thinking, chat and tool calls, reports drift to a monitor chat and nudges the agent back on track.
 - [WithHuman](https://github.com/BobWithHuman/withhuman-core) - Runtime guard for autonomous coding agents that asks Jev what caused each action and whether it goes against what you asked, before it runs. A local Jev-compatible server can stand in.
 - [Suporte Ampère](https://github.com/anwarhermuche/suporte-ampere) - Workshop support chatbot on LangGraph where Jev runs the input and output guardrails, routes each message and gates actions that need approval, while an LLM writes the replies. Also needs OpenAI and Groq keys, or runs a keyless demo mode. Portuguese.
+- [jev-sentinel](https://github.com/harshwasan/jev-sentinel) - Checks a coding agent's tool calls before they run, its tool outputs before it reads them and its replies afterwards, with secret scrubbing and optional task pinning; a Pi extension and a Claude Code and Codex plugin. Not the listed jev-guard.
 
 ## Model Routing
 
@@ -463,6 +464,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [Nouli](https://github.com/nouli-ai/nouli) - Terminal app, CLI and Rust library that keeps a ledger of decisions and the facts behind them, so later questions to Jev or another System One service can reuse earlier answers.
 - [jev-seo](https://github.com/AkashPriyadarshii/jev-seo) - Rust CLI and MCP server for SEO and answer-engine audits of local content and live sites, with Jev scoring pages under a per-run spend cap and a rules-only mode without a key.
 - [jevcut](https://github.com/VBS2004/jevcut) - Cuts long videos such as podcasts and talks into standalone short clips: code transcribes the video and enumerates possible cut points, and Jev judges which moments are worth clipping and where each one starts and ends, without ever naming a timestamp itself.
+- [riff](https://github.com/scale-venture-partners/riff) - Prose linter with ruff-style rule codes: static rules run locally, and the semantic rules and the document-type check are questions for Jev.
 
 ## Browser & Computer Use
 
@@ -515,6 +517,8 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [karpo-browser](https://github.com/machinepulse-ai/karpo-browser) - Browser for AI agents, as an MCP server and Claude Code plugin, in which your agent's model plans and reads while a decision model picks each click, keystroke and scroll from the page's own options. Jev through OpenRouter by default, or any System One endpoint you host.
 - [jev-mcp](https://github.com/legostin/jev-mcp) - MCP server that lets Claude Code, Codex and other agents drive a real Chrome browser. The agent plans, and Jev makes the small calls: which element, which suggestion, whether to dismiss a banner. Works through TypeSafe or OpenRouter.
 - [jev-ego](https://github.com/romaluev/jev-ego) - TypeScript browser agent for the ego lite browser on macOS that uses jev-ultrafast's indexed actions and asks Jev for the next move, one request per step.
+- [Doppio](https://github.com/bigai-nlco/Doppio) - Full-duplex voice agent for macOS from BIGAI that keeps listening while it speaks and works in your apps, with Jev choosing controls and simple edits and a reasoning model handling the rest. Also needs a reasoning-model key and local speech servers.
+- [jevdrive](https://github.com/awesamarth/jevdrive) - Computer use for coding agents on macOS: the agent hands over a goal through MCP, the CLI or a library, and Jev picks each click and keystroke through Cua Driver. Alpha.
 
 ## Data & Observability
 
@@ -612,7 +616,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [jev-chat jarvis for Mac](https://github.com/jev-chat/jev-chat-jarvis-mac) *(unmaintained)* - Read-only floating panel for chat apps on Apple Silicon Macs: reads the window through accessibility or OCR, judges intent and risk with Jev in the cloud or the open decider-2b model offline, and drafts replies in several styles. Chinese.
 - [slop-filter](https://github.com/adamnroman/slop-filter) *(unmaintained)* - Chrome and Firefox extension that hides AI-generated posts and comments on X, LinkedIn and Reddit.
 - [JevBystander](https://github.com/Nisaka520/JevBystander) *(unmaintained)* - Android accessibility reader for WeChat that judges the other person's message and shows three short prompts: it writes no replies and modifies nothing. Chinese.
-- [Paper Radar](https://github.com/Eliot5566/JEV-Paper-Radar) - Reads the morning's new arXiv papers against interests you write in plain English and surfaces the few worth opening.
+- [Paper Radar](https://github.com/Eliot5566/paper-radar) - Reads the morning's new arXiv papers against interests you write in plain English and surfaces the few worth opening.
 - [sift](https://github.com/bohutang/sift) *(unmaintained)* - Chrome extension that labels every post on X - substance, humor, chit-chat, promo, junk - flags the AI-written and off-topic ones, and hides whichever categories you turn off. The author reports about $0.00003 per post.
 - [jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) - Telegram bot that asks whether each group message is spam and deletes only high-confidence matches. Administrators are exempt, and a channel identity only when a fresh lookup proves it is the group's own linked channel.
 - [hey-jev](https://github.com/henryklunaris/hey-jev) - Mac voice assistant that maps what you said onto an action - apps, windows, volume, Spotify, dark mode - and handles two instructions in one sentence.
