@@ -10,7 +10,7 @@
 Jev answers structured questions (**Choice**, **Score**, **Noul**) about program state in a single fast pass. The projects below use it for the questions that come up again and again in real software: *should we, which one, how much, what next?* Open-ended generation and deep reasoning still go to a conventional LLM.
 
 <!-- stats:start -->
-**727 entries · every one checked to actually call Jev · last reviewed 2026-12-19**
+**727 entries · every one checked to actually call Jev · last reviewed 2026-12-20**
 <!-- stats:end -->
 
 There are over a thousand Jev repositories on GitHub, and most of them only mention it. This list is selective, and the bar is written down:
@@ -56,22 +56,22 @@ Browse and filter this list, and read guides on getting started and pricing, at 
 
 ## Trending
 
-Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-19.
+Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-20.
 
 | Project                       |  Stars | This week |
 | ----------------------------- | -----: | --------: |
-| vercel-labs/agent-desktop     | 29,267 |      +401 |
-| jaredpalmer/kev               | 10,894 |      +166 |
-| machinepulse-ai/karpo-browser |    441 |      +130 |
-| OmniAI-Lab-CUHKSZ/REAL_JEV    |    307 |      +128 |
-| AlexjComeau/marmalade         |    208 |      +108 |
-| NandhaKishorM/laya            | 36,425 |      +107 |
-| browser-use/jev-ultrafast     | 25,107 |       +85 |
-| realZachi/pg-jev              |  1,394 |       +57 |
-| Tencent/WePocketModel         |  1,312 |       +56 |
-| alexei-led/claude-router      |     97 |       +42 |
+| vercel-labs/agent-desktop     | 29,317 |      +385 |
+| jaredpalmer/kev               | 10,913 |      +157 |
+| machinepulse-ai/karpo-browser |    456 |      +144 |
+| NandhaKishorM/laya            | 36,441 |      +111 |
+| AlexjComeau/marmalade         |    210 |      +110 |
+| OmniAI-Lab-CUHKSZ/REAL_JEV    |    311 |      +105 |
+| browser-use/jev-ultrafast     | 25,106 |       +61 |
+| realZachi/pg-jev              |  1,395 |       +55 |
+| alexei-led/claude-router      |     98 |       +43 |
+| jev-chat/jev-chat-jarvis      |  8,691 |       +42 |
 
-**New to this list this week:** `bigai-nlco/Doppio`, `gosuda/DalGona`, `Eliot5566/paper-radar`, `anwarhermuche/suporte-ampere`, `awesamarth/jevdrive` and 7 more.
+**New to this list this week:** `bigai-nlco/Doppio`, `gosuda/DalGona`, `tacticodotai/Jevbridge`, `Eliot5566/paper-radar`, `anwarhermuche/suporte-ampere` and 8 more.
 
 Sortable, with hands-on reviews: [mrjev.com/projects](https://mrjev.com/projects/?sort=rising).
 
