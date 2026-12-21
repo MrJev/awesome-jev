@@ -953,7 +953,6 @@ Other community lists of Jev projects, each with its own scope and bar:
 - [meta-awesome-jev](https://github.com/stefanwebb/meta-awesome-jev) - Merges and de-duplicates about a hundred community Jev lists, showing for each entry how many of them cite it.
 - [OmniJev/awesome-jev-papers](https://github.com/OmniJev/awesome-jev-papers) - Research papers on Jev and the open models built in its shape, with a companion site.
 - [Jev in the Wild](https://github.com/Jessie-QingYu/jev-in-the-wild) - Machine-readable index of Jev projects, use cases and benchmarks, rebuilt daily, with a section for where Jev struggles.
-- [Jev Survey](https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV) - Reading list of papers, models and benchmarks on Jev and typed decision models, gathered for a survey.
 - [boyuh/Awesome-Jev](https://github.com/boyuh/Awesome-Jev) - Papers and tools on Jev, with author-checked summaries and a companion survey.
 
 ## Contributing
