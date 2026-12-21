@@ -10,7 +10,7 @@
 Jev answers structured questions (**Choice**, **Score**, **Noul**) about program state in a single fast pass. The projects below use it for the questions that come up again and again in real software: *should we, which one, how much, what next?* Open-ended generation and deep reasoning still go to a conventional LLM.
 
 <!-- stats:start -->
-**754 entries · every one checked to actually call Jev · last reviewed 2026-12-21**
+**753 entries · every one checked to actually call Jev · last reviewed 2026-12-21**
 <!-- stats:end -->
 
 There are over a thousand Jev repositories on GitHub, and most of them only mention it. This list is selective, and the bar is written down:
@@ -862,7 +862,6 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [jevbetter](https://github.com/olanotolu/jevbetter) *(unmaintained)* - A one-pass option scorer built from scratch that trains on the same JSONL format as Jevlike.
 - [Jev-style decisions on a laptop](https://github.com/rorshopping/jev-on-a-laptop) *(unmaintained)* - Unofficial study of parallel constrained decoding on stock small models on an Apple Silicon laptop: prefill the context once, then answer every typed field in one batched pass.
 - [mini-Jev](https://github.com/r-ms/mini-jev) *(unmaintained)* - Preregistered experiment on a frozen Qwen3-4B that compares reading option-letter logits in one pass with generating JSON under a grammar.
-- [TypeLLM](https://github.com/TypeLLM/TypeLLM) - Type-safe generation for existing autoregressive LLMs without changing their weights, run against a model you serve with SGLang or through the project's hosted API. Its README credits Jev as the inspiration.
 
 ## Games & Real-Time Demos
 
