@@ -4,42 +4,21 @@
 # Other curated lists that are not in Related Lists. Anything under that
 # heading is already skipped by discovery, so it does not belong here.
 
-# Reviewed 2026-09-18, not added
-benomahony/nouls
-blakestone-x/jev-mcp
+# Reviewed 2026-09-18, not added. This block was a bulk ignore with no reasons recorded.
+# Re-checked 2026-12-21 against the code: the 26 that call Jev or reproduce it and are over
+# the bar are now listed; two under ten stars and one deleted repository were dropped from
+# this file so discovery can offer them again. What stays has its reason beside it.
+# Old names of repositories the list carries under their new ones
 BunsDev/typesafe-ai-playground
-compozy/yoshi
-dannote/jev
-daseinlabs/open-jev
-DevMortimer/pi-typesafe
 gamesonrblx/Jevbridge
-genai-craft/openvons
-IAmUnbounded/save-token-jev-clean
+# Jev optional: an experimental, off-by-default routing toggle in a voice plugin for BB
 jem-computer/bb-live
-jomatsu/pi-jev-auto-mode
-jon-devlapaz/jev-me
-JoshuaSP/open-jev
-mejiasd3v/pi-jev-router
-mizchi/jev-playground
-monteduro/killmyidea
-olanotolu/jevbetter
-opaielsheikh/ai-elo-ranker
-r-ms/mini-jev
-rorshopping/jev-on-a-laptop
-saiashirwad/effect-questions
-shantanugoel/ask-jev-skill
-shantanugoel/mario-jev
-shiftynick/jev-axi
-sorrycc/typesafe-snake
-trungdq88/youtube-sponsor-detection
-Twister915/typesafe-ai
-vinilana/jev-eval-agent
-vlad-terin/jev-use
-wmoto-ai/local-decision-playground
+# Jev optional: a companion engine you add at setup in a large general agent
 wundercorp/loki
-Ying-Kai-Liao/jev-browser
-zadescoxp/Jev-Trades
-zmtomorrow/TypeAR
+# Archived by their owners
+jon-devlapaz/jev-me
+wmoto-ai/local-decision-playground
+# Other curated lists that are not in Related Lists
 karanb192/awesome-claude-code-mods
 JackZeng/Jev_apps
 
@@ -516,3 +495,14 @@ Shankaraa/mickey
 dvarahq/dvara-ai-gateway
 # Needs an account we will not open: the default backend reaches Jev through the user's OpenCode account
 atvari-eu/opencode-decisions
+# 2026-12-21 triage
+# Not a Jev project: interview questions by company; "Typesafe AI" is one of the companies
+kevin-2023-code/Tech-Interview-Questions
+# Jev optional: one of several decider specs, local by default, in a Freefall-based Mandarin voice agent
+starixs/StarDive
+# Jev optional: an off-by-default second opinion (--jev) in Polymarket BTC trading bots; shipped weights give its answers no weight
+VGabriel45/polymarket-btc-lag-bot
+# Jev optional: an opt-in tool-call approver (approver = "jev") in a general coding-agent orchestrator
+lucianodiisouza/harnaissance
+# Jev is one provider among many in a menu bar agent for typed and spoken commands
+byte271/BlinkDive
