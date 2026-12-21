@@ -61,6 +61,10 @@ ilyamk/jev-gmail-ai-spam-filter-and-labeling
 # Matched only by an incidental mention, or adjacent work that does not call
 # or reproduce Jev. Checked in the code, not just the description.
 jlt-commons/awesome-jolt
+# TypeLLM: listed on 2026-12-21 and withdrawn the same day. The package talks to SGLang or
+# to the project's own hosted API; it neither calls Jev nor serves /v1/systemone (its README
+# says the System One endpoint exists only on the hosted API). Jev is called in one
+# comparison notebook, and evals/typed-decisions/run.py is a client of the hosted API.
 TypeLLM/TypeLLM
 
 # Jev is present but not central: a real call exists, yet the feature is
