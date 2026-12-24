@@ -10,7 +10,7 @@
 Jev answers structured questions (**Choice**, **Score**, **Noul**) about program state in a single fast pass. The projects below use it for the questions that come up again and again in real software: *should we, which one, how much, what next?* Open-ended generation and deep reasoning still go to a conventional LLM.
 
 <!-- stats:start -->
-**753 entries · every one checked to actually call Jev · last reviewed 2026-12-23**
+**753 entries · every one checked to actually call Jev · last reviewed 2026-12-24**
 <!-- stats:end -->
 
 There are over a thousand Jev repositories on GitHub, and most of them only mention it. This list is selective, and the bar is written down:
@@ -56,20 +56,20 @@ Browse and filter this list, and read guides on getting started and pricing, at 
 
 ## Trending
 
-Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-23.
+Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-24.
 
 | Project                               |  Stars | This week |
 | ------------------------------------- | -----: | --------: |
-| vercel-labs/agent-desktop             | 29,459 |      +334 |
-| jaredpalmer/kev                       | 10,950 |      +125 |
-| machinepulse-ai/karpo-browser         |    456 |       +92 |
-| NandhaKishorM/laya                    | 36,483 |       +90 |
-| jev-chat/jev-chat-jarvis              |  8,727 |       +59 |
-| realZachi/pg-jev                      |  1,396 |       +55 |
-| browser-use/jev-ultrafast             | 25,112 |       +36 |
-| Carol-lyh/Jeveration                  |    371 |       +32 |
-| Tencent/WePocketModel                 |  1,330 |       +29 |
-| shengjidaguai-china/goutoujunshi-chat |    806 |       +28 |
+| vercel-labs/agent-desktop             | 29,510 |      +333 |
+| jaredpalmer/kev                       | 10,957 |      +109 |
+| NandhaKishorM/laya                    | 36,503 |      +104 |
+| machinepulse-ai/karpo-browser         |    456 |       +79 |
+| realZachi/pg-jev                      |  1,396 |       +53 |
+| jev-chat/jev-chat-jarvis              |  8,726 |       +50 |
+| Carol-lyh/Jeveration                  |    374 |       +35 |
+| shengjidaguai-china/goutoujunshi-chat |    810 |       +33 |
+| browser-use/jev-ultrafast             | 25,116 |       +26 |
+| CopilotKit/openfuse                   |  6,729 |       +22 |
 
 **New to this list this week:** `monteduro/killmyidea`, `Ying-Kai-Liao/jev-browser`, `bigai-nlco/Doppio`, `daseinlabs/open-jev`, `trungdq88/youtube-sponsor-detection` and 28 more.
 
