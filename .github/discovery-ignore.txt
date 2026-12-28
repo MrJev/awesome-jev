@@ -510,3 +510,23 @@ VGabriel45/polymarket-btc-lag-bot
 lucianodiisouza/harnaissance
 # Jev is one provider among many in a menu bar agent for typed and spoken commands
 byte271/BlinkDive
+
+# Triage 2026-12-28 (#114), code read at HEAD, nothing run.
+# Not Jev projects: an interview-question list, a licence-adoption list, a Bangla NLP paper list
+kevin-2023-code/Tech-OA-Questions
+manuelpaulo/awesome-mitnc
+sakhadib/Awesome-Bangla-NLP-Papers
+# Jev is one OpenRouter model option among many in a captcha solver whose default is another model
+ichioda/captain
+# Skill pack that tells the agent to run other Jev tools (git-jev, jev-scout, limpet); it makes no Jev call of its own
+AkashPriyadarshii/jev-superpowers
+# Jev optional: one of several bring-your-own-key noise-filter providers in a personal data hub
+darkshadoww/landline
+# Jev optional: a sticker-picking model slot on OpenRouter in a general QQ group-chat agent
+FYWinds/YggdrasilBot
+# Jev optional: an opt-in title-ranking step in a YouTube video skill; titles follow fixed rules without a key
+zentesimal/faceless-youtube-video-creator-skill
+# Jev optional: reviews study gates only when an owner saves a key; otherwise the owner approves by hand
+lykeion-tech/lykeion
+# Jev is one of four providers for an optional post-transcription correction step in a dictation app
+eandualem/entune

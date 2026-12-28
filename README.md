@@ -10,7 +10,7 @@
 Jev answers structured questions (**Choice**, **Score**, **Noul**) about program state in a single fast pass. The projects below use it for the questions that come up again and again in real software: *should we, which one, how much, what next?* Open-ended generation and deep reasoning still go to a conventional LLM.
 
 <!-- stats:start -->
-**753 entries · every one checked to actually call Jev · last reviewed 2026-12-28**
+**762 entries · every one checked to actually call Jev · last reviewed 2026-12-28**
 <!-- stats:end -->
 
 There are over a thousand Jev repositories on GitHub, and most of them only mention it. This list is selective, and the bar is written down:
@@ -226,6 +226,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [dspy-side-questions](https://github.com/cmpnd-ai/dspy-side-questions) - DSPy optimizer for programs that call Jev: a reflection model reads the traces and proposes yes-or-no side questions to ask beside the core question.
 - [Understudy](https://github.com/Endgame-Labs/understudy) - CPU-only proxy in front of Jev and other System One models that learns each repeated question from the lead's answers, then answers it locally when it can.
 - [effect-questions](https://github.com/saiashirwad/effect-questions) *(unmaintained)* - Semantic judgment as an Effect primitive: yes/no checks, branches and scores over a value inside `Effect.gen`, answered through its Jev provider.
+- [jev-resilience](https://github.com/Vicente-MD/jev-resilience) - Spring Boot WebFlux starter that asks Jev whether an HTTP 200 response is really a failure and raises exceptions Resilience4j can count. Jev is the default provider; it fails open without a key unless configured otherwise.
 
 ## Agent Integrations (MCP & Skills)
 
@@ -407,6 +408,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [Suporte Ampère](https://github.com/anwarhermuche/suporte-ampere) - Workshop support chatbot on LangGraph where Jev runs the input and output guardrails, routes each message and gates actions that need approval, while an LLM writes the replies. Also needs OpenAI and Groq keys, or runs a keyless demo mode. Portuguese.
 - [jev-sentinel](https://github.com/harshwasan/jev-sentinel) - Checks a coding agent's tool calls before they run, its tool outputs before it reads them and its replies afterwards, with secret scrubbing and optional task pinning; a Pi extension and a Claude Code and Codex plugin. Not the listed jev-guard.
 - [pi-jev-auto-mode](https://github.com/jomatsu/pi-jev-auto-mode) *(unmaintained)* - Auto mode for the Pi coding agent that judges `bash`, `write` and `edit` calls with a decision model, Jev by default, and fails closed when no decision can be made.
+- [Context Shield](https://github.com/bojieli/context-shield) - Go hook for Claude Code and Codex CLI that asks Jev whether tool output or a subagent reply matches your policy before it reaches the main agent, and can replace it with a notice or ask for a revision.
 
 ## Model Routing
 
@@ -442,6 +444,8 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [Herdr-Jev](https://github.com/flaviomartil/herdr-jev) - Plugin for the Herdr pane manager that asks Jev to triage each coding-agent turn into a tier and reasoning effort, then hands it to Claude Code, Codex, Antigravity, Kimi or OpenCode, with a local heuristic when there is no key. Workers it starts skip permission prompts unless you set `HERDR_JEV_BYPASS=0`.
 - [JAO](https://github.com/ysu7120-lab/Jev-Agent-auto-Orchestration) - Claude Code plugin that asks Jev where each request should run, on which model tier and at what effort, with Korean-first intent definitions; without a key it falls back to Claude Code's own classifier and only advises. PolyForm Noncommercial licence.
 - [pi-jev-router](https://github.com/mejiasd3v/pi-jev-router) *(unmaintained)* - Has Jev choose the model and reasoning effort for a Pi session. Reaches Jev through Vercel AI Gateway and needs a gateway key.
+- [pi-jewter](https://github.com/bobuk/pi-jewter) - Pi extension that asks Jev before each agent step what kind of task it is and picks one of your configured models and a thinking level for it.
+- [jev-effort-router](https://github.com/AlphaPerseii3000/jev-effort-router) - Hermes Agent plugin that asks Jev on each turn which model and reasoning effort to use, through Requesty or OpenRouter; Jev only steers and the chosen model does the work.
 
 ## Command-Line Tools
 
@@ -532,6 +536,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [Doppio](https://github.com/bigai-nlco/Doppio) - Full-duplex voice agent for macOS from BIGAI that keeps listening while it speaks and works in your apps, with Jev choosing controls and simple edits and a reasoning model handling the rest. Also needs a reasoning-model key and local speech servers.
 - [jevdrive](https://github.com/awesamarth/jevdrive) - Computer use for coding agents on macOS: the agent hands over a goal through MCP, the CLI or a library, and Jev picks each click and keystroke through Cua Driver. Alpha.
 - [jev-browser (Ying-Kai-Liao)](https://github.com/Ying-Kai-Liao/jev-browser) - Browser automation as a library, CLI and MCP server. The calling LLM names one outcome per step; a single Jev request picks the element, action and value and says whether the step is done, blocked or irreversible, and Playwright performs it.
+- [Versailles](https://github.com/graseeel/Versailles) - Voice-driven desktop computer-use agent for macOS, Windows and Linux. Jev is one of two built-in decision providers for choosing the next action, next to a text model you bring for multi-step requests.
 
 ## Data & Observability
 
@@ -670,6 +675,9 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [Kill My Idea](https://github.com/monteduro/killmyidea) - Describe a startup idea and one Jev request scores it on eight questions; code turns the weighted average into kill it, fix it or ship it. No generative LLM.
 - [Sponsor Skip](https://github.com/trungdq88/youtube-sponsor-detection) *(unmaintained)* - Chrome extension and small web app that skip sponsor reads on YouTube. Jev only names a transcript line or answers yes or no about what it heard, and code owns every timestamp. Two of its modes also need a Deepgram key.
 - [FocusOn](https://github.com/What-a-move/FocusOn) - Study-focus app for macOS with a Chrome extension: a local classifier decides whether the screen is study, and Jev matches the page's title and text against your to-do so the app can tell you when you drift. Runs against its own Spring Boot and FastAPI servers. Korean.
+- [jev-seo](https://github.com/AgriciDaniel/jev-seo) - Crawls a site from its homepage URL, checks it against a fixed set of SEO rules and asks Jev typed questions about each page, then ranks the fixes into PDF, spreadsheet and Markdown reports.
+- [classify](https://github.com/chaeyn/classify) - Self-hosted group chat for a team of AI bots in which Jev decides which bots should answer each post, falling back to the team's leader bot and then to fixed rules when there is no key or Jev is unsure.
+- [Jev Web Analyzer](https://github.com/replynodes/jev-web-analyzer) - Next.js app that fetches a SaaS homepage and asks Jev a set of founder-style questions about it through the Vercel AI Gateway, showing the answers with their probabilities.
 
 ## Evaluation & Benchmarks
 
@@ -936,6 +944,7 @@ For tools that need no Jev at all, the whole Open Models & Reproductions section
 - [Awesome Jev Prompts](https://github.com/vicfei/awesome-jev-prompts) - Question patterns, anti-patterns and calibration notes for Jev and other System One engines, sorted by question type and job, with a linter. English and Chinese.
 - [upskilling-mwc-taller](https://github.com/midudev/upskilling-mwc-taller) - Workshop by midudev on MCP UI, WebMCP, Jev and in-browser AI, with a live-coded first Jev decision and a proxy the exercises call. Spanish.
 - [Jev-Like Models in Decision Systems](https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV) - Survey of Jev and other typed decision models from a CUHK-Shenzhen-led group, with results from its JevLimit benchmark and a topic-sorted collection of the 316 papers it cites. Paper and results only; no benchmark code.
+- [Learn Jev End to End](https://github.com/harshithsunku/learn-jev-end-to-end) - Free course of twelve notebooks that pair Jev with an LLM on agent use cases such as triage, guardrails, routing and evaluation, run through one OpenRouter key.
 
 ## Related Lists
 
