@@ -10,7 +10,7 @@
 Jev answers structured questions (**Choice**, **Score**, **Noul**) about program state in a single fast pass. The projects below use it for the questions that come up again and again in real software: *should we, which one, how much, what next?* Open-ended generation and deep reasoning still go to a conventional LLM.
 
 <!-- stats:start -->
-**762 entries · every one checked to actually call Jev · last reviewed 2026-12-28**
+**762 entries · every one checked to actually call Jev · last reviewed 2026-12-29**
 <!-- stats:end -->
 
 There are over a thousand Jev repositories on GitHub, and most of them only mention it. This list is selective, and the bar is written down:
@@ -56,22 +56,22 @@ Browse and filter this list, and read guides on getting started and pricing, at 
 
 ## Trending
 
-Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-28.
+Stars gained in the last 7 days, from our own daily snapshots. Updated 2026-12-29.
 
 | Project                               |  Stars | This week |
 | ------------------------------------- | -----: | --------: |
-| vercel-labs/agent-desktop             | 29,667 |      +289 |
-| NandhaKishorM/laya                    | 36,554 |      +100 |
-| jaredpalmer/kev                       | 11,007 |       +75 |
-| browser-use/jev-ultrafast             | 25,149 |       +38 |
-| jev-chat/jev-chat-jarvis              |  8,746 |       +32 |
-| Dongbumlee/ontosmith                  |    354 |       +28 |
-| jiwidi/jiwo                           |    338 |       +21 |
-| StartLuxLabs/StartLux-Decision        |  1,834 |       +19 |
-| shengjidaguai-china/goutoujunshi-chat |    822 |       +19 |
-| mode-io/vllm-jev                      |    975 |       +18 |
+| vercel-labs/agent-desktop             | 29,712 |      +294 |
+| NandhaKishorM/laya                    | 36,572 |      +104 |
+| jaredpalmer/kev                       | 11,014 |       +72 |
+| OmniAI-Lab-CUHKSZ/REAL_JEV            |    355 |       +41 |
+| browser-use/jev-ultrafast             | 25,156 |       +38 |
+| Dongbumlee/ontosmith                  |    363 |       +37 |
+| jev-chat/jev-chat-jarvis              |  8,752 |       +29 |
+| StartLuxLabs/StartLux-Decision        |  1,838 |       +22 |
+| mode-io/vllm-jev                      |    981 |       +20 |
+| shengjidaguai-china/goutoujunshi-chat |    825 |       +20 |
 
-**New to this list this week:** `monteduro/killmyidea`, `Ying-Kai-Liao/jev-browser`, `daseinlabs/open-jev`, `trungdq88/youtube-sponsor-detection`, `vinilana/jev-eval-agent` and 23 more.
+**New to this list this week:** `AgriciDaniel/jev-seo`, `Grasel-Labs/Versailles`, `tacticodotsi/Jevbridge`, `brainstormity/S1-Discord-Moderator`, `bojieli/context-shield` and 6 more.
 
 Sortable, with hands-on reviews: [mrjev.com/projects](https://mrjev.com/projects/?sort=rising).
 
